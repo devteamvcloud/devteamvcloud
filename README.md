@@ -24,6 +24,8 @@ a live conversation: separate models for drafts and final captions so a draft ca
 of a caption, language pinning for drafts only, and a doubt rule that says "unclear" rather than
 inventing a fluent wrong sentence. It runs on a phone browser, one button, standing up.
 
+[The full write-up, with the measurements →](https://github.com/devteamvcloud/ai-translator)
+
 ### HomeLab — the estate this work runs on
 
 Two Proxmox hosts, two NAS units, our own DNS resolver, a self-hosted mesh VPN and a gateway with
@@ -32,6 +34,8 @@ nobody has restored is a hope, not a backup.
 
 This is our development environment and our reference architecture. It is the same shape we propose to
 a client who has decided to stop renting their own infrastructure.
+
+[What running it has taught us →](https://github.com/devteamvcloud/homelab)
 
 ### TradingBot — research discipline before money
 
@@ -45,6 +49,14 @@ that in a harness than with money. We withdrew the result and wrote down why.
 
 No language model sits in the trade path. Nothing here is investment advice and no client funds are
 involved.
+
+[How the strategy died, in numbers →](https://github.com/devteamvcloud/trading-bot)
+
+---
+
+Those three links open **write-ups, not source code**: what the system does, how it is put together,
+what it measured, and what went wrong. The code itself stays in our rack. We describe our work; we do
+not hand out the engines.
 
 ---
 
